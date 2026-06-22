@@ -1,0 +1,23 @@
+﻿# Node modules
+node_modules/
+# Build outputs
+android/app/build/
+android/build/
+ios/build/
+android/app/.cxx/
+android/.gradle/
+# Environment files
+*.env
+*.keystore
+*.jks
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+metro.config.js.local
